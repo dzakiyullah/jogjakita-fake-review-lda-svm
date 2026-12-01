@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the accompanying paper."
+title: "Weakly Supervised Fake Review Detection and Sentiment Profiling for a Local Ride-Hailing Application Using Latent Dirichlet Allocation and a Linear Support Vector Machine — reproducibility package"
+authors:
+  - family-names: Dzakiyullah
+    given-names: Nur Rachman
+    orcid: "https://orcid.org/0000-0001-8124-1655"
+    affiliation: "Universitas Alma Ata, Yogyakarta, Indonesia"
+  - family-names: Maharani
+    given-names: Mutiara Puspita
+    orcid: "https://orcid.org/0009-0000-4175-6021"
+    affiliation: "Universitas Alma Ata, Yogyakarta, Indonesia"
+  - family-names: Wicaksono
+    given-names: Yanuar
+    orcid: "https://orcid.org/0000-0002-7754-591X"
+    affiliation: "Universitas Alma Ata, Yogyakarta, Indonesia"
+  - family-names: Setiawan
+    given-names: Eko
+    orcid: "https://orcid.org/0009-0000-6068-7914"
+    affiliation: "Universitas Alma Ata, Yogyakarta, Indonesia"
+repository-code: "https://github.com/dzakiyullah/jogjakita-fake-review-lda-svm"
+license: MIT
+date-released: "2026-12-01"
+keywords:
+  - fake review detection
+  - weak supervision
+  - latent dirichlet allocation
+  - support vector machine
+  - Indonesian

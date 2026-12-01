@@ -1,0 +1,9 @@
+,A_replikasi_mean,B_tanpa_kebocoran_mean,B_std,selisih_B_minus_A
+accuracy,0.8853,0.8858,0.0356,0.0005
+precision_weighted,0.887,0.8877,0.0361,0.0007
+recall_weighted,0.8853,0.8858,0.0356,0.0005
+f1_weighted,0.8852,0.8857,0.0356,0.0005
+precision,0.8716,0.8712,0.048,-0.0004
+recall,0.8791,0.8814,0.0558,0.0023
+f1,0.8742,0.8751,0.0391,0.0009
+roc_auc,0.9618,0.9611,0.0178,-0.0007

@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/mutiarapuspitamaharani/scrapping.jogjakita",
+  "commit": "d12f4ed4857340c7e348406dfc91337d21b65c0b",
+  "frozen_on": "2026-12-01",
+  "anonymisation": "Usernames replaced by row-order pseudonyms U0001-U1891 on 2026-12-01; all other columns byte-identical in content to the source commit.",
+  "source_sha256_before_anonymisation": {
+    "data/frozen/data_preprocessing.csv": "0d227bdac3f7b1536fdebf3e31d893c765120157e187db2d7e2e329618fd6689",
+    "data/frozen/hasil_pelabelan_lda.csv": "3a7202b8ff9ace309550c42398a580da553cf05a5460e3a0aaf90a6586d6d01d",
+    "data/frozen/hasil_sentimen_lengkap.csv": "d76991ba84c0292b31ee0113a1e6893ab5e3b2f05943686e45045b51ed644828",
+    "data/raw/hasil_scraping_jogjakita.csv": "ad8f8c770eef675ef5c1eddcdcfff9423d54a93f9e12707d200e59b3e335d38b"
+  },
+  "files": {
+    "data/frozen/data_preprocessing.csv": "ec361b3cdf83ee49d28d3b7da72711fe0d733c9f5a13a31f76f5228065e83ee7",
+    "data/frozen/hasil_pelabelan_lda.csv": "db07099919997009843708eae69238e1f02133762e96cd9c7dce5e79595bc361",
+    "data/frozen/hasil_sentimen_lengkap.csv": "ad8b526563456db3a90b633e2319da85c52fd6da3f047970a43bc3626e995823",
+    "data/raw/hasil_scraping_jogjakita.csv": "36c1e0dfbe66ceea896f07c64e58d7c9e330a0e4e9980de5f1fd0d7ee07a4277"
+  }
+}

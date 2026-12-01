@@ -1,0 +1,108 @@
+{
+  "baselines": [
+    {
+      "model": "Majority (Dummy)",
+      "accuracy": 0.5452,
+      "precision_weighted": 0.2973,
+      "recall_weighted": 0.5452,
+      "f1_weighted": 0.3847,
+      "f1_std": 0.0008
+    },
+    {
+      "model": "Multinomial NB",
+      "accuracy": 0.8652,
+      "precision_weighted": 0.866,
+      "recall_weighted": 0.8652,
+      "f1_weighted": 0.8649,
+      "f1_std": 0.0254
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8588,
+      "precision_weighted": 0.8604,
+      "recall_weighted": 0.8588,
+      "f1_weighted": 0.8583,
+      "f1_std": 0.0275
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.843,
+      "precision_weighted": 0.8518,
+      "recall_weighted": 0.843,
+      "f1_weighted": 0.8431,
+      "f1_std": 0.0214
+    },
+    {
+      "model": "Linear SVM (paper)",
+      "accuracy": 0.8858,
+      "precision_weighted": 0.8877,
+      "recall_weighted": 0.8858,
+      "f1_weighted": 0.8857,
+      "f1_std": 0.0337
+    }
+  ],
+  "wilcoxon": [
+    {
+      "vs": "Majority (Dummy)",
+      "mean_diff_F1(SVM-baseline)": 0.501,
+      "wilcoxon_p": 0.002
+    },
+    {
+      "vs": "Multinomial NB",
+      "mean_diff_F1(SVM-baseline)": 0.0208,
+      "wilcoxon_p": 0.1055
+    },
+    {
+      "vs": "Logistic Regression",
+      "mean_diff_F1(SVM-baseline)": 0.0274,
+      "wilcoxon_p": 0.0371
+    },
+    {
+      "vs": "Random Forest",
+      "mean_diff_F1(SVM-baseline)": 0.0427,
+      "wilcoxon_p": 0.0059
+    }
+  ],
+  "repeated_cv": [
+    {
+      "index": "accuracy",
+      "mean": 0.8901097187412976,
+      "std": 0.0228407021718729,
+      "min": 0.8095238095238095,
+      "max": 0.9365079365079365,
+      "95%CI_low": 0.8518518518518519,
+      "95%CI_high": 0.9312169312169312
+    },
+    {
+      "index": "precision_weighted",
+      "mean": 0.891697811864254,
+      "std": 0.0225537714009191,
+      "min": 0.8167003064962249,
+      "max": 0.9375340708674041,
+      "95%CI_low": 0.8524379884471628,
+      "95%CI_high": 0.9324502922937666
+    },
+    {
+      "index": "recall_weighted",
+      "mean": 0.8901097187412976,
+      "std": 0.0228407021718729,
+      "min": 0.8095238095238095,
+      "max": 0.9365079365079365,
+      "95%CI_low": 0.8518518518518519,
+      "95%CI_high": 0.9312169312169312
+    },
+    {
+      "index": "f1_weighted",
+      "mean": 0.8900515804256481,
+      "std": 0.022958918470017256,
+      "min": 0.8098439734477386,
+      "max": 0.9366008029374365,
+      "95%CI_low": 0.8511326765669894,
+      "95%CI_high": 0.9312223319306546
+    }
+  ],
+  "rating_only": {
+    "accuracy": 0.6419994430520746,
+    "f1_weighted": 0.638851408383809
+  }
+}

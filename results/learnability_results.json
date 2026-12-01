@@ -1,0 +1,21 @@
+{
+  "refit_lda_vs_frozen_agreement": 0.9857218402961396,
+  "linear_rule_vs_refit_lda_agreement": 0.970386039132734,
+  "linear_rule_vs_frozen_agreement": 0.958223162347964,
+  "linear_rule_auc_vs_frozen": 0.9920104662441072,
+  "CG_1star_share": 0.3744186046511628,
+  "CG_5star_share": 0.36511627906976746,
+  "OR_1star_share": 0.1959262851600388,
+  "OR_5star_share": 0.6498545101842871,
+  "majority_share": 0.5452141723955579,
+  "top_words": [
+    {
+      "topic": "0 (OR)",
+      "top_10_words": "aplikasi jogja baik bagus driver nya moga bisa jogjakita yg"
+    },
+    {
+      "topic": "1 (CG)",
+      "top_10_words": "tidak saya bisa driver aplikasi yg udah mantap order pesan"
+    }
+  ]
+}

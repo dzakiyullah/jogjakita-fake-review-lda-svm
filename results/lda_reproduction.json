@@ -1,0 +1,18 @@
+[
+  {
+    "teks": "kode_asli",
+    "n_topik0(OR)": 958,
+    "n_topik1(CG)": 933,
+    "kesesuaian_dengan_label_beku": 0.3363,
+    "top_topik0": "driver aplikasi nya gak yg ga aja udah order masuk",
+    "top_topik1": "aplikasi jogja bagus jogjakita moga bantu mantap murah yg layan"
+  },
+  {
+    "teks": "teks_final_paper",
+    "n_topik0(OR)": 1048,
+    "n_topik1(CG)": 843,
+    "kesesuaian_dengan_label_beku": 0.9857,
+    "top_topik0": "aplikasi jogja baik bagus driver nya moga bisa jogjakita yg",
+    "top_topik1": "tidak saya bisa driver aplikasi yg udah mantap order pesan"
+  }
+]

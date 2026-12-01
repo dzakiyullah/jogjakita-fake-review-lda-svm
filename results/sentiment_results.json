@@ -1,0 +1,29 @@
+{
+  "table": [
+    {
+      "label_name": "CG",
+      "Positive": 318,
+      "Negative": 542,
+      "Total": 860,
+      "% Negative": 63.0,
+      "% Positive": 37.0
+    },
+    {
+      "label_name": "OR",
+      "Positive": 569,
+      "Negative": 462,
+      "Total": 1031,
+      "% Negative": 44.8,
+      "% Positive": 55.2
+    }
+  ],
+  "test": {
+    "chi2": 62.448975635488196,
+    "p": 2.734379979153687e-15,
+    "dof": 1,
+    "chi2_yates": 61.71982134512337,
+    "p_yates": 3.959741263619659e-15,
+    "phi": 0.18172592789448241,
+    "N": 1891
+  }
+}

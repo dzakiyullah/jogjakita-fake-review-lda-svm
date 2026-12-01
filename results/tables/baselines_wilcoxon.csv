@@ -1,0 +1,5 @@
+vs,mean_diff_F1(SVM-baseline),wilcoxon_p
+Majority (Dummy),0.501,0.002
+Multinomial NB,0.0208,0.1055
+Logistic Regression,0.0274,0.0371
+Random Forest,0.0427,0.0059
