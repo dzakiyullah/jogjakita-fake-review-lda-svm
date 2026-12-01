@@ -18,6 +18,12 @@ authors:
     given-names: Eko
     orcid: "https://orcid.org/0009-0000-6068-7914"
     affiliation: "Universitas Alma Ata, Yogyakarta, Indonesia"
+doi: "10.5281/zenodo.24706170"
+version: "1.0.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24706170"
+    description: "Zenodo archive of release v1.0.0"
 repository-code: "https://github.com/dzakiyullah/jogjakita-fake-review-lda-svm"
 license: MIT
 date-released: "2026-12-01"

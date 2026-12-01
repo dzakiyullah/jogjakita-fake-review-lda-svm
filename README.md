@@ -1,10 +1,14 @@
 # Weakly Supervised Fake Review Detection for a Local Ride-Hailing App (LDA + Linear SVM)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24706170.svg)](https://doi.org/10.5281/zenodo.24706170)
+
 Reproducibility package for the manuscript
 
 > Dzakiyullah, N.R., Maharani, M.P., Wicaksono, Y., Setiawan, E.: *Weakly Supervised Fake Review Detection and Sentiment Profiling for a Local Ride-Hailing Application Using Latent Dirichlet Allocation and a Linear Support Vector Machine.* Submitted to the Journal of Universal Computer Science (J.UCS).
 
 The package recomputes **every number reported in the paper** from frozen, checksummed data and reports PASS/FAIL for each one (`results/VERIFICATION_REPORT.md`). Current status: **42 / 42 PASS**.
+
+Archived release: v1.0.0, DOI [10.5281/zenodo.24706170](https://doi.org/10.5281/zenodo.24706170).
 
 ## Quick start
 
